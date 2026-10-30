@@ -29,7 +29,7 @@ export default function WhatsAppButton() {
       target="_blank"
       rel="noopener noreferrer"
       aria-label={t("whatsappAria")}
-      className="group fixed bottom-5 right-5 z-40 inline-flex items-center gap-2.5 rounded-full border border-[#116e78] bg-white p-1.5 font-ui text-[#116e78] shadow-[0px_12px_30px_-10px_rgba(0,0,0,0.25)] transition-all duration-200 hover:-translate-y-0.5 hover:bg-[#116e78] hover:text-white sm:bottom-6 sm:right-6 sm:pr-5"
+      className="group fixed bottom-[calc(var(--bottom-bar,0px)+1.25rem)] right-5 z-40 inline-flex items-center gap-2.5 rounded-full border border-[#116e78] bg-white p-1.5 font-ui text-[#116e78] shadow-[0px_12px_30px_-10px_rgba(0,0,0,0.25)] transition-all duration-200 hover:-translate-y-0.5 hover:bg-[#116e78] hover:text-white sm:bottom-[calc(var(--bottom-bar,0px)+1.5rem)] sm:right-6 sm:pr-5"
     >
       <span className="flex h-10 w-10 items-center justify-center rounded-full bg-[#116e78] text-white transition-colors duration-200 group-hover:bg-white group-hover:text-[#116e78]">
         <FaWhatsapp size={22} aria-hidden />

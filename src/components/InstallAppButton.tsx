@@ -30,7 +30,7 @@ export default function InstallAppButton() {
     <>
       {mode !== "hidden" && (
         <div
-          className="fixed bottom-36 right-0 z-40 hidden lg:block"
+          className="fixed bottom-[calc(var(--bottom-bar,0px)+9rem)] right-0 z-40 hidden lg:block"
           onMouseEnter={() => setOpen(true)}
           onMouseLeave={() => {
             setOpen(false);
@@ -113,7 +113,7 @@ export default function InstallAppButton() {
       {done && (
         <p
           role="status"
-          className="soft-fade fixed bottom-20 right-5 z-40 inline-flex items-center gap-2 rounded-full bg-[#116e78] px-4 py-2.5 font-ui text-sm font-medium text-white shadow-[0px_12px_30px_-10px_rgba(0,0,0,0.35)] sm:bottom-24 sm:right-6"
+          className="soft-fade fixed bottom-[calc(var(--bottom-bar,0px)+5rem)] right-5 z-40 inline-flex items-center gap-2 rounded-full bg-[#116e78] px-4 py-2.5 font-ui text-sm font-medium text-white shadow-[0px_12px_30px_-10px_rgba(0,0,0,0.35)] sm:bottom-[calc(var(--bottom-bar,0px)+6rem)] sm:right-6"
         >
           <Check size={16} aria-hidden />
           {t("done")}

@@ -363,7 +363,7 @@ export default function WelcomeModal() {
 
       {/* Recordatorio tipo pestaña: abajo a la izquierda, pegado al borde de la pantalla */}
       {armed && !snoozed && !isOpen && !onShopPage && (
-        <div className="teaser-in fixed bottom-0 left-4 z-40 sm:left-8">
+        <div className="teaser-in fixed bottom-[var(--bottom-bar,0px)] left-4 z-40 sm:left-8">
           <div className="relative rounded-t-2xl border-2 border-b-0 border-[#2E2E2E] bg-white shadow-[0_-10px_40px_-8px_rgba(0,0,0,0.3)]">
             <Link
               href="/our-coffee/products"

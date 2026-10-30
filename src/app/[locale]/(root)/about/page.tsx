@@ -68,6 +68,22 @@ export default function HistoryGrainAndGrains() {
     }
   }, [active]);
 
+  /* La barra de años va fija abajo: avisa su alto (--bottom-bar) para que
+     los botones flotantes (WhatsApp, instalar app) suban y no la tapen */
+  useEffect(() => {
+    const bar = barRef.current;
+    if (!bar) return;
+    const root = document.documentElement;
+    const update = () => root.style.setProperty("--bottom-bar", `${bar.offsetHeight}px`);
+    update();
+    const observer = new ResizeObserver(update);
+    observer.observe(bar);
+    return () => {
+      observer.disconnect();
+      root.style.removeProperty("--bottom-bar");
+    };
+  }, []);
+
   const scrollToSection = (index: number) => {
     sectionRefs.current[index]?.scrollIntoView({ behavior: "smooth" });
   };
