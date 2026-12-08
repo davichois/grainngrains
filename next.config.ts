@@ -7,6 +7,13 @@ const TRACEABILITY_URL = "https://forestlandsentinel.grainngrains.org";
 
 const nextConfig: NextConfig = {
   allowedDevOrigins: ["192.168.68.51"],
+  experimental: {
+    serverActions: {
+      /* Por defecto Next solo deja 1 MB por Server Action. Las fotos de
+         producto y los PDF van por uploadFile(), que ya corta en 15 MB. */
+      bodySizeLimit: "15mb",
+    },
+  },
   /* La antigua página /traceability (y sus códigos) ya no existe: los
      enlaces viejos y lo que esté en buscadores van a Forestland Sentinel */
   async redirects() {

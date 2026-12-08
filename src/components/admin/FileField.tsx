@@ -67,13 +67,19 @@ export default function FileField({
     const form = new FormData();
     form.append("file", file);
     form.append("folder", folder);
-    const r = await uploadFile(form);
-    setBusy(false);
-    if (r.url) {
-      setUrl(r.url);
-      uploaded.current.add(r.url);
+    try {
+      const r = await uploadFile(form);
+      if (r.url) {
+        setUrl(r.url);
+        uploaded.current.add(r.url);
+      }
+      else setError(r.error ?? "No se pudo subir.");
+    } catch {
+      /* P. ej. el archivo pasa del límite de Next (serverActions.bodySizeLimit) */
+      setError("No se pudo subir el archivo (¿pesa demasiado?). Prueba con uno más ligero.");
+    } finally {
+      setBusy(false);
     }
-    else setError(r.error ?? "No se pudo subir.");
   };
 
   const tabs: { id: Mode; label: string; icon: typeof ImageIcon }[] = [

@@ -39,3 +39,6 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# material de marketing (videos, PSD, renders): local, no va al repo
+/marketing
