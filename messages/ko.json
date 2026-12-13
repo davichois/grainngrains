@@ -733,7 +733,8 @@
       "general": "일반 문의",
       "greenQuote": "생두 견적",
       "roastedQuote": "원두 견적",
-      "wholesale": "도매 구매"
+      "wholesale": "도매 구매",
+      "forestSentinel": "Forest Land Sentinel을 도입하고 싶어요"
     },
     "fields": {
       "name": "이름",
@@ -743,7 +744,8 @@
       "country": "국가",
       "volume": "예상 수량",
       "message": "문의 내용",
-      "messageQuote": "찾으시는 커피, 프로필, 인증, 일정을 알려 주세요"
+      "messageQuote": "찾으시는 커피, 프로필, 인증, 일정을 알려 주세요",
+      "messageSentinel": "협동조합에 대해 알려주세요: 조합원 수, 필요한 모듈, 희망 도입 시기"
     },
     "volumeHint": {
       "greenQuote": "예: 컨테이너 1대",
@@ -753,6 +755,7 @@
     "consent": "<privacy>개인정보 처리방침</privacy>에 따라 문의 답변을 위해 제 정보가 사용되는 것에 동의합니다.",
     "submit": "메시지 보내기",
     "submitQuote": "견적 요청하기",
+    "submitSentinel": "데모 신청하기",
     "sending": "보내는 중…",
     "success": {
       "title": "메시지를 보냈습니다!",

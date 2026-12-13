@@ -735,7 +735,8 @@
       "general": "Allgemeine Frage",
       "greenQuote": "Angebot Rohkaffee",
       "roastedQuote": "Angebot Röstkaffee",
-      "wholesale": "Großhandel"
+      "wholesale": "Großhandel",
+      "forestSentinel": "Ich möchte Forest Land Sentinel"
     },
     "fields": {
       "name": "Vor- und Nachname",
@@ -745,7 +746,8 @@
       "country": "Land",
       "volume": "Geschätzte Menge",
       "message": "Deine Nachricht",
-      "messageQuote": "Welchen Kaffee suchst du? Profil, Zertifizierungen und Zeitrahmen"
+      "messageQuote": "Welchen Kaffee suchst du? Profil, Zertifizierungen und Zeitrahmen",
+      "messageSentinel": "Erzählen Sie uns von Ihrer Kooperative: wie viele Mitglieder, welche Module Sie brauchen und bis wann"
     },
     "volumeHint": {
       "greenQuote": "Z. B. 1 Container",
@@ -755,6 +757,7 @@
     "consent": "Ich bin einverstanden, dass meine Daten zur Beantwortung meiner Anfrage gemäß der <privacy>Datenschutzerklärung</privacy> verwendet werden.",
     "submit": "Nachricht senden",
     "submitQuote": "Angebot anfordern",
+    "submitSentinel": "Demo anfragen",
     "sending": "Wird gesendet…",
     "success": {
       "title": "Nachricht gesendet!",

@@ -4,4 +4,5 @@ export const TYPE_LABEL: Record<string, string> = {
   greenQuote: "Cotización café verde",
   roastedQuote: "Cotización café tostado",
   wholesale: "Mayorista",
+  forestSentinel: "Forest Land Sentinel",
 };

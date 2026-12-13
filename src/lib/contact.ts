@@ -6,11 +6,29 @@ export const INQUIRY_TYPES = [
   "greenQuote",
   "roastedQuote",
   "wholesale",
+  "forestSentinel",
 ] as const;
 export type InquiryType = (typeof INQUIRY_TYPES)[number];
 
-/** Tipos que son cotización (piden empresa y volumen) */
-export const isQuote = (t: InquiryType) => t !== "general";
+/* Dos preguntas distintas, y antes eran una sola. «¿Pide volumen?» y
+   «¿pregunta una organización?» coincidían mientras lo único que no era
+   consulta general era una cotización de café. Con Forest Land Sentinel ya
+   no: quien lo pide es una cooperativa —hace falta su nombre y su país—
+   pero no compra sacos, así que preguntarle «volumen estimado: ej. 1
+   contenedor» sería pedirle un dato que no tiene sentido para lo que
+   quiere. */
+
+/** Cotizaciones de café: las que sí piden un volumen. */
+export const QUOTE_TYPES = ["greenQuote", "roastedQuote", "wholesale"] as const;
+export type QuoteType = (typeof QUOTE_TYPES)[number];
+
+/** Si lleva volumen. Es un predicado para que `volumeHint.<tipo>` se indexe
+    solo, sin un `Exclude` escrito a mano que hay que recordar ampliar. */
+export const isQuote = (t: InquiryType): t is QuoteType =>
+  (QUOTE_TYPES as readonly string[]).includes(t);
+
+/** Si pregunta una organización y no una persona: pide empresa y país. */
+export const needsOrg = (t: InquiryType) => t !== "general";
 
 export interface ContactInput {
   type: InquiryType;

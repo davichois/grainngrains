@@ -4,7 +4,12 @@ import { useLocale, useTranslations } from "next-intl";
 import { useId, useState, type InputHTMLAttributes } from "react";
 import { AlertTriangle, ChevronDown, Loader2 } from "lucide-react";
 import { Link } from "@/src/i18n/navigation";
-import { INQUIRY_TYPES, isQuote, type InquiryType } from "@/src/lib/contact";
+import {
+  INQUIRY_TYPES,
+  isQuote,
+  needsOrg,
+  type InquiryType,
+} from "@/src/lib/contact";
 
 const INK = "#1E1E1E";
 
@@ -88,7 +93,10 @@ export default function ContactForm({
   const [error, setError] = useState<string | null>(null);
   /* Momento en que se abrió el formulario (los bots envían al instante) */
   const [startedAt] = useState(() => Date.now());
+  /* `quote` abre el volumen; `org` abre empresa y país. Forest Land
+     Sentinel es lo segundo sin ser lo primero. */
   const quote = isQuote(type);
+  const org = needsOrg(type);
 
   const submit = async (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
@@ -212,15 +220,15 @@ export default function ContactForm({
             label={t("fields.phone")}
             maxLength={30}
           />
-          {/* Campos de cotización: se despliegan/recogen animando la altura
+          {/* Quién pregunta: se despliegan/recogen animando la altura
               (0fr ↔ 1fr) y la opacidad; ocultos quedan inertes y no se envían */}
           <div
             className={`grid transition-[grid-template-rows,opacity,margin] duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] sm:col-span-3 ${
-              quote
+              org
                 ? "grid-rows-[1fr] opacity-100"
                 : "-mt-4 grid-rows-[0fr] opacity-0"
             }`}
-            inert={!quote}
+            inert={!org}
           >
             <div className="overflow-hidden">
               <div className="grid items-end gap-4 sm:grid-cols-3">
@@ -230,7 +238,7 @@ export default function ContactForm({
                   autoComplete="organization"
                   label={t("fields.company")}
                   maxLength={120}
-                  disabled={!quote}
+                  disabled={!org}
                 />
                 <SquareField
                   id="ct-country"
@@ -238,29 +246,28 @@ export default function ContactForm({
                   autoComplete="country-name"
                   label={t("fields.country")}
                   maxLength={60}
-                  disabled={!quote}
+                  disabled={!org}
                 />
-                <SquareField
-                  id="ct-volume"
-                  name="volume"
-                  label={t("fields.volume")}
-                  placeholder={
-                    isQuote(type)
-                      ? t(
-                          `volumeHint.${type as Exclude<InquiryType, "general">}`,
-                        )
-                      : ""
-                  }
-                  maxLength={80}
-                  disabled={!quote}
-                />
+                {quote && (
+                  <SquareField
+                    id="ct-volume"
+                    name="volume"
+                    label={t("fields.volume")}
+                    placeholder={t(`volumeHint.${type}`)}
+                    maxLength={80}
+                  />
+                )}
               </div>
             </div>
           </div>
           <div className="sm:col-span-3">
             <label htmlFor={ids.message} className={labelCls}>
-              <span key={quote ? "q" : "g"} className="soft-fade">
-                {quote ? t("fields.messageQuote") : t("fields.message")}
+              <span key={type} className="soft-fade">
+                {type === "forestSentinel"
+                  ? t("fields.messageSentinel")
+                  : quote
+                    ? t("fields.messageQuote")
+                    : t("fields.message")}
               </span>
             </label>
             <textarea
@@ -336,9 +343,11 @@ export default function ContactForm({
             )}
             {status === "sending"
               ? t("sending")
-              : quote
-                ? t("submitQuote")
-                : t("submit")}
+              : type === "forestSentinel"
+                ? t("submitSentinel")
+                : quote
+                  ? t("submitQuote")
+                  : t("submit")}
             {status !== "sending" && (
               <span
                 aria-hidden

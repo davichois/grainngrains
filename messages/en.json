@@ -733,7 +733,8 @@
       "general": "General question",
       "greenQuote": "Green coffee quote",
       "roastedQuote": "Roasted coffee quote",
-      "wholesale": "Wholesale purchase"
+      "wholesale": "Wholesale purchase",
+      "forestSentinel": "I want Forest Land Sentinel"
     },
     "fields": {
       "name": "Full name",
@@ -743,7 +744,8 @@
       "country": "Country",
       "volume": "Estimated volume",
       "message": "Your message",
-      "messageQuote": "Tell us what coffee you're looking for, profile, certifications and timing"
+      "messageQuote": "Tell us what coffee you're looking for, profile, certifications and timing",
+      "messageSentinel": "Tell us about your cooperative: how many members, which modules you need and by when"
     },
     "volumeHint": {
       "greenQuote": "E.g. 1 container",
@@ -753,6 +755,7 @@
     "consent": "I agree that my data will be used to answer my request, according to the <privacy>privacy policy</privacy>.",
     "submit": "Send message",
     "submitQuote": "Request a quote",
+    "submitSentinel": "Request a demo",
     "sending": "Sending…",
     "success": {
       "title": "Message sent!",

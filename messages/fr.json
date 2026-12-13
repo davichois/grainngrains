@@ -735,7 +735,8 @@
       "general": "Question générale",
       "greenQuote": "Devis café vert",
       "roastedQuote": "Devis café torréfié",
-      "wholesale": "Achat en gros"
+      "wholesale": "Achat en gros",
+      "forestSentinel": "Je veux Forest Land Sentinel"
     },
     "fields": {
       "name": "Nom et prénom",
@@ -745,7 +746,8 @@
       "country": "Pays",
       "volume": "Volume estimé",
       "message": "Votre message",
-      "messageQuote": "Dites-nous quel café vous cherchez : profil, certifications et délais"
+      "messageQuote": "Dites-nous quel café vous cherchez : profil, certifications et délais",
+      "messageSentinel": "Parlez-nous de votre coopérative : combien de membres, quels modules vous intéressent et pour quand"
     },
     "volumeHint": {
       "greenQuote": "Ex. : 1 conteneur",
@@ -755,6 +757,7 @@
     "consent": "J'accepte que mes données soient utilisées pour répondre à ma demande, conformément à la <privacy>politique de confidentialité</privacy>.",
     "submit": "Envoyer le message",
     "submitQuote": "Demander un devis",
+    "submitSentinel": "Demander une démonstration",
     "sending": "Envoi…",
     "success": {
       "title": "Message envoyé !",

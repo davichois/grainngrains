@@ -735,7 +735,8 @@
       "general": "一般的なご質問",
       "greenQuote": "生豆のお見積もり",
       "roastedQuote": "焙煎コーヒーのお見積もり",
-      "wholesale": "卸売のご相談"
+      "wholesale": "卸売のご相談",
+      "forestSentinel": "Forest Land Sentinel を導入したい"
     },
     "fields": {
       "name": "お名前",
@@ -745,7 +746,8 @@
       "country": "国",
       "volume": "想定数量",
       "message": "お問い合わせ内容",
-      "messageQuote": "ご希望のコーヒー、風味、認証、納期などをお知らせください"
+      "messageQuote": "ご希望のコーヒー、風味、認証、納期などをお知らせください",
+      "messageSentinel": "協同組合についてお聞かせください：組合員数、必要なモジュール、導入時期"
     },
     "volumeHint": {
       "greenQuote": "例：コンテナ1本",
@@ -755,6 +757,7 @@
     "consent": "<privacy>プライバシーポリシー</privacy>に従い、お問い合わせへの回答のために私のデータが使用されることに同意します。",
     "submit": "送信する",
     "submitQuote": "見積もりを依頼する",
+    "submitSentinel": "デモを依頼する",
     "sending": "送信中…",
     "success": {
       "title": "送信しました！",

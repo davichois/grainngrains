@@ -25,6 +25,7 @@ const LABELS_ES = {
   greenQuote: "Cotización de café verde",
   roastedQuote: "Cotización de café tostado",
   wholesale: "Compra mayorista",
+  forestSentinel: "Forest Land Sentinel",
 };
 
 export async function POST(request: Request) {
@@ -80,7 +81,12 @@ export async function POST(request: Request) {
     hero: {
       bg: "#116e78",
       color: "#ffffff",
-      kicker: quote ? "Nueva cotización" : "Nuevo mensaje",
+      kicker:
+        input.type === "forestSentinel"
+          ? "Forest Land Sentinel"
+          : quote
+            ? "Nueva cotización"
+            : "Nuevo mensaje",
       title: input.name,
       text: `${label} desde la web. Responde este correo para contestarle directamente.`,
     },

@@ -735,7 +735,8 @@
       "general": "Consulta general",
       "greenQuote": "Cotización café verde",
       "roastedQuote": "Cotización café tostado",
-      "wholesale": "Compra mayorista"
+      "wholesale": "Compra mayorista",
+      "forestSentinel": "Quiero el Forest Land Sentinel"
     },
     "fields": {
       "name": "Nombre y apellido",
@@ -745,7 +746,8 @@
       "country": "País",
       "volume": "Volumen estimado",
       "message": "Tu mensaje",
-      "messageQuote": "Cuéntanos qué café buscas, perfil, certificaciones y plazos"
+      "messageQuote": "Cuéntanos qué café buscas, perfil, certificaciones y plazos",
+      "messageSentinel": "Cuéntanos de tu cooperativa: cuántos socios, qué módulos te interesan y para cuándo"
     },
     "volumeHint": {
       "greenQuote": "Ej.: 1 contenedor",
@@ -755,6 +757,7 @@
     "consent": "Acepto que usen mis datos para responder mi consulta, según la <privacy>política de privacidad</privacy>.",
     "submit": "Enviar mensaje",
     "submitQuote": "Solicitar cotización",
+    "submitSentinel": "Solicitar una demostración",
     "sending": "Enviando…",
     "success": {
       "title": "¡Mensaje enviado!",

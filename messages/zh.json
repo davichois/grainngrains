@@ -735,7 +735,8 @@
       "general": "一般咨询",
       "greenQuote": "生豆报价",
       "roastedQuote": "烘焙咖啡报价",
-      "wholesale": "批发采购"
+      "wholesale": "批发采购",
+      "forestSentinel": "我想要 Forest Land Sentinel"
     },
     "fields": {
       "name": "姓名",
@@ -745,7 +746,8 @@
       "country": "国家",
       "volume": "预估数量",
       "message": "您的留言",
-      "messageQuote": "请告诉我们您需要的咖啡：风味、认证和时间"
+      "messageQuote": "请告诉我们您需要的咖啡：风味、认证和时间",
+      "messageSentinel": "请介绍您的合作社：社员人数、需要哪些模块，以及预计时间"
     },
     "volumeHint": {
       "greenQuote": "例如：1 个货柜",
@@ -755,6 +757,7 @@
     "consent": "我同意按照<privacy>隐私政策</privacy>使用我的数据来回复我的咨询。",
     "submit": "发送留言",
     "submitQuote": "申请报价",
+    "submitSentinel": "申请演示",
     "sending": "发送中…",
     "success": {
       "title": "留言已发送！",
